@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from '../router';
 import { LangToggle } from '../components/LangToggle';
 import { Chip } from '../components/ui';
 import { journeyCopy } from '../content/journey';
@@ -24,9 +24,9 @@ export function Journey() {
             <p className="muted" style={{ fontSize: 17, lineHeight: 1.55 }}>{t.lead}</p>
           </div>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-            <Link to="/advisor" className="btn btn-primary">{t.navAdv}</Link>
-            <Link to="/credit" className="btn btn-secondary">{t.navCred}</Link>
-            <Link to="/fulfilment" className="btn btn-secondary">{t.navBo}</Link>
+            <Link to="advisor" className="btn btn-primary">{t.navAdv}</Link>
+            <Link to="credit" className="btn btn-secondary">{t.navCred}</Link>
+            <Link to="fulfilment" className="btn btn-secondary">{t.navBo}</Link>
           </div>
         </header>
 

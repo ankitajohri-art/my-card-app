@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink } from '../router';
 import { useCopy } from '../i18n';
 import { LangToggle } from './LangToggle';
 
@@ -21,13 +21,13 @@ export function AppShell({ user, children }: Props) {
     <div style={{ minHeight: '100vh' }}>
       <header className="topbar">
         <div className="topbar-left">
-          <Link to="/" className="topbar-brand">
+          <Link to="journey" className="topbar-brand">
             {t.app}
           </Link>
           <nav>
-            <NavLink to="/advisor">{t.adv}</NavLink>
-            <NavLink to="/credit">{t.cred}</NavLink>
-            <NavLink to="/fulfilment">{t.bo}</NavLink>
+            <NavLink to="advisor">{t.adv}</NavLink>
+            <NavLink to="credit">{t.cred}</NavLink>
+            <NavLink to="fulfilment">{t.bo}</NavLink>
           </nav>
         </div>
         <div className="topbar-right">

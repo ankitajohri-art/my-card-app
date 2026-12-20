@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../router';
 import { AppShell } from '../components/AppShell';
 import { Check, Chip, Fact, KV, Panel } from '../components/ui';
 import { creditCopy } from '../content/credit';
@@ -182,7 +182,7 @@ export function Credit() {
             {done && <div role="status" className="notice notice-info notice-strong">{doneText}</div>}
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <button type="button" className="btn btn-primary btn-lg" style={{ flex: '1 1 auto' }} onClick={() => setDone(true)}>{cta}</button>
-              <Link to="/advisor" className="btn btn-secondary btn-lg" style={{ flex: '0 1 auto', padding: '13px 16px' }}>{t.back}</Link>
+              <Link to="advisor" className="btn btn-secondary btn-lg" style={{ flex: '0 1 auto', padding: '13px 16px' }}>{t.back}</Link>
             </div>
           </Panel>
         </div>
