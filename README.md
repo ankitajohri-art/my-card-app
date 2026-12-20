@@ -23,3 +23,9 @@ npm run dev
 - `src/pages/` one component per screen
 - `src/i18n.tsx` language context (saved in `localStorage`) and DKK / number formatting
 - `src/styles.css` design tokens (CSS variables) and component classes
+
+## Hosting
+
+`npm run build` writes a static site to `dist/` with relative asset paths and `#name` routes (`#advisor`, `#credit`, `#fulfilment`), so it runs from any folder or subpath.
+
+`.github/workflows/deploy-pages.yml` builds and deploys to GitHub Pages on every push to `main`. One-time setup: the repository must be public (or on a paid plan), and under **Settings → Pages**, **Source** must be **GitHub Actions**. The site is then served at `https://<owner>.github.io/my-card-app/`.
